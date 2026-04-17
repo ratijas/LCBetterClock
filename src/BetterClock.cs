@@ -10,16 +10,8 @@ namespace BetterClock
         public void Awake()
         {
             Settings.InitConfig(Config);
-            Harmony harmony = new Harmony(MyPluginInfo.PLUGIN_GUID);
-            Logger.LogInfo("Applying Harmony patches");
-            harmony.PatchAll(Assembly.GetExecutingAssembly());
-            int patchedMethods = 0;
-            foreach (MethodBase method in harmony.GetPatchedMethods())
-            {
-                Logger.LogInfo("Patched " + method.DeclaringType.Name + "." + method.Name);
-                patchedMethods++;
-            }
-            Logger.LogInfo(patchedMethods + " patches applied");
+            Harmony.CreateAndPatchAll(Assembly.GetExecutingAssembly(), MyPluginInfo.PLUGIN_GUID);
+            Logger.LogInfo($"{MyPluginInfo.PLUGIN_GUID} v{MyPluginInfo.PLUGIN_VERSION} has loaded!");
         }
     }
 }
