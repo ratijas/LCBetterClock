@@ -37,4 +37,15 @@
         </PropertyGroup>
     </Target>
 
+    <!-- Call with `dotnet build -target:PackThunderstore` -->
+    <Target Name="PackThunderstore" DependsOnTargets="PostBuildEvent;SetPluginVersion">
+        <Exec Command="dotnet tool restore" />
+        <Exec Command="dotnet tcli build --config-path &quot;$(ProjectDir)thunderstore/thunderstore.toml&quot; --package-version $(PlainVersion)" />
+    </Target>
+
+    <!-- Call with `dotnet build -target:PublishThunderstore` -->
+    <Target Name="PublishThunderstore" DependsOnTargets="PackThunderstore">
+        <Exec Command="dotnet tcli publish --config-path &quot;$(ProjectDir)thunderstore/thunderstore.toml&quot; --package-version $(PlainVersion)" />
+    </Target>
+
 </Project>
