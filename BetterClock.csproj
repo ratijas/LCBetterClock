@@ -3,7 +3,13 @@
     <PropertyGroup>
         <TargetFramework>netstandard2.1</TargetFramework>
         <Nullable>disable</Nullable>
-        <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+        <RootNamespace>BetterClock</RootNamespace>
+        <AssemblyName>BetterClock</AssemblyName>
+        <Product>BetterClock</Product>
+        <Description>Customize the look of the clock and when you can see it</Description>
+        <Copyright>Copyright © BlueAmulet 2023</Copyright>
+
+        <!-- NuGet Information -->
         <RestoreAdditionalProjectSources>
             https://nuget.bepinex.dev/v3/index.json
         </RestoreAdditionalProjectSources>
