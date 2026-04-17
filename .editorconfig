@@ -1,0 +1,8 @@
+[*.cs]
+
+# IDE0130: Namespace does not match folder structure
+dotnet_diagnostic.IDE0130.severity = none
+
+# IDE0047: Remove unnecessary parentheses
+# For clarity, sometimes leave them be
+dotnet_diagnostic.IDE0047.severity = none
