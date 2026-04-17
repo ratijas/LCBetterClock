@@ -1,4 +1,8 @@
 # BetterClock
+
+[![Thunderstore Version](https://img.shields.io/thunderstore/v/BlueAmulet/LCBetterClock?logo=thunderstore&logoColor=white)](https://thunderstore.io/c/lethal-company/p/BlueAmulet/LCBetterClock/)
+[![Thunderstore Downloads](https://img.shields.io/thunderstore/dt/BlueAmulet/LCBetterClock?logo=thunderstore&logoColor=white)](https://thunderstore.io/c/lethal-company/p/BlueAmulet/LCBetterClock/)
+
 Allows the clock to be customizable, all features may be changed via config file.  
 <!-- Thunderstore I can't believe I have to rename my mod because I have another mod called BetterClock for Muck. -->
 ## Features

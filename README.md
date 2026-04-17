@@ -1,4 +1,8 @@
 # BetterClock for Lethal Company
+
+[![Thunderstore Version](https://img.shields.io/thunderstore/v/BlueAmulet/LCBetterClock?logo=thunderstore&logoColor=white)](https://thunderstore.io/c/lethal-company/p/BlueAmulet/LCBetterClock/)
+[![Thunderstore Downloads](https://img.shields.io/thunderstore/dt/BlueAmulet/LCBetterClock?logo=thunderstore&logoColor=white)](https://thunderstore.io/c/lethal-company/p/BlueAmulet/LCBetterClock/)
+
 Adds customizability, improvements, and bug fixes to the Lethal Company clock.  
 Download via Thunderstore [here](https://thunderstore.io/c/lethal-company/p/BlueAmulet/LCBetterClock/)
 
