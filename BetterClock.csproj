@@ -1,8 +1,15 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
+    <!-- Platform & Language Properties -->
     <PropertyGroup>
         <TargetFramework>netstandard2.1</TargetFramework>
+        <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+        <LangVersion>latest</LangVersion>
         <Nullable>disable</Nullable>
+    </PropertyGroup>
+
+    <PropertyGroup>
+        <TargetFramework>netstandard2.1</TargetFramework>
         <RootNamespace>BetterClock</RootNamespace>
         <AssemblyName>BetterClock</AssemblyName>
         <Product>BetterClock</Product>
