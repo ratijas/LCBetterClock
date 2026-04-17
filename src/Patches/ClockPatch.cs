@@ -15,7 +15,7 @@ internal static class ClockPatch
     private static bool overrideDisplay = false;
 
     [HarmonyPostfix]
-    [HarmonyPatch("Awake")]
+    [HarmonyPatch(nameof(HUDManager.Awake))]
     public static void PostfixAwake(ref HUDManager __instance)
     {
         if (Settings.compact.Value)
@@ -52,7 +52,7 @@ internal static class ClockPatch
     }
 
     [HarmonyPrefix]
-    [HarmonyPatch("SetClockVisible")]
+    [HarmonyPatch(nameof(HUDManager.SetClockVisible))]
     public static bool PrefixVisible(ref HUDManager __instance)
     {
         // Keybind override
@@ -103,7 +103,7 @@ internal static class ClockPatch
     }
 
     [HarmonyPostfix]
-    [HarmonyPatch("SetClock")]
+    [HarmonyPatch(nameof(HUDManager.SetClock))]
     public static void PostfixSetClock(ref HUDManager __instance, ref float timeNormalized, ref float numberOfHours)
     {
         int time = (int)(timeNormalized * (60f * numberOfHours)) + 360;
@@ -169,7 +169,7 @@ internal static class ClockPatch
 
     [HarmonyPostfix]
     [HarmonyPatch(typeof(TimeOfDay))]
-    [HarmonyPatch("MoveTimeOfDay")]
+    [HarmonyPatch(nameof(TimeOfDay.MoveTimeOfDay))]
     public static void PostfixMoveTimeOfDay(ref TimeOfDay __instance, ref float ___changeHUDTimeInterval)
     {
         // Update clock faster
