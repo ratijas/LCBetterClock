@@ -9,9 +9,8 @@ using UnityEngine;
 namespace BetterClock.Patches;
 
 [HarmonyPatch(typeof(HUDManager))]
-internal static class ClockPatch
+internal static class HUDManagerPatches
 {
-    private static int lastTime = -1;
     private static bool overrideDisplay = false;
 
     [HarmonyPostfix]
@@ -166,9 +165,14 @@ internal static class ClockPatch
         }
         __instance.clockNumber.text = text;
     }
+}
+
+[HarmonyPatch(typeof(TimeOfDay))]
+internal static class TimeOfDayPatches
+{
+    private static int lastTime = -1;
 
     [HarmonyPostfix]
-    [HarmonyPatch(typeof(TimeOfDay))]
     [HarmonyPatch(nameof(TimeOfDay.MoveTimeOfDay))]
     public static void PostfixMoveTimeOfDay(ref TimeOfDay __instance, ref float ___changeHUDTimeInterval)
     {
