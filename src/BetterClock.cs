@@ -4,18 +4,13 @@ using System.Reflection;
 
 namespace BetterClock
 {
-    [BepInPlugin(ID, Name, Version)]
+    [BepInPlugin(MyPluginInfo.PLUGIN_GUID, MyPluginInfo.PLUGIN_NAME, MyPluginInfo.PLUGIN_VERSION)]
     public class BetterClock : BaseUnityPlugin
     {
-        internal const string Name = "BetterClock";
-        internal const string Author = "BlueAmulet";
-        internal const string ID = Author + "." + Name;
-        internal const string Version = "1.0.3";
-
         public void Awake()
         {
             Settings.InitConfig(Config);
-            Harmony harmony = new Harmony(ID);
+            Harmony harmony = new Harmony(MyPluginInfo.PLUGIN_GUID);
             Logger.LogInfo("Applying Harmony patches");
             harmony.PatchAll(Assembly.GetExecutingAssembly());
             int patchedMethods = 0;
