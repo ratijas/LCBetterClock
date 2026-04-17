@@ -1,5 +1,9 @@
 ## Changelog
 
+### 1.1.0
+
+Updated for Lethal Company v81 (also known as "v80").
+
 ### 1.0.3
 
 Added a keybind option to override the visibility of the clock.  
